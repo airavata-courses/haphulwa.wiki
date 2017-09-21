@@ -13,3 +13,7 @@
 * Microservices talk to each other using RabbitMQ RPC model.
 * Each microservice has a Dockerfile and Jenkinsfile.
 * The services are up and running on Jetstream TACC domain.
+
+### Notes on Jenkins configuration
+* A GitHub hook is configured which would be triggered every time a new commit is done on any of the branches.
+* After a commit has been made, the Jenkinsfile would remove the previous image, rebuild and re-run the image. 
