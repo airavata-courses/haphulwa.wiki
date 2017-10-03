@@ -15,4 +15,6 @@ URL for the same is: http://129.114.17.184:8080/ResourceAllocator
 If the row is successfully added, you will get a success message or else it would stay on the index page with an error message 'Could not insert'.
 
 Other tasks achieved in this assignment: Setting up airavata locally
+
+
 Future Tasks: Configuring deployment of airavata using ansible scripts, integrating database layer with other layers of resource allocator 
